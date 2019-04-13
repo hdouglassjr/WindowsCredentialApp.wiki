@@ -1,7 +1,7 @@
 # Welcome to the WindowsCredentialApp wiki!
 ---
 ## Project Details
-This repository is a working WPF UI application to list windows generic credentials stored in the Credential Manager of Windows using the builtin windows command cmdkey:
+This repository is a working WPF UI application to list windows generic credentials stored in the Credential Manager  using the builtin command cmdkey:
 ```
 cmdkey /list
 ```
@@ -20,3 +20,4 @@ What inspired this idea was to eleviate constant manual updating of passwords th
 [id2]:https://github.com/MahApps
 [id3]:https://github.com/MaterialDesignInXAML
 
+[^footnote] **Note:** Future release changes will include a form for creating a new generic credential and a grouping view.
