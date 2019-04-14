@@ -15,6 +15,7 @@ In addition to just listing your generic credentials, it also gives you the abil
 What inspired this idea was to eleviate constant manual updating of passwords through the Credential Manager applet or issuing commands via the command line using cmdkey.exe.  It makes use of the helpful Credential Management API posted by [ilyalozovyy][id] and UI styling and themes using [MahApps][id2] and [MaterialDesignXAML][id3].
 
 ## The User Interface
+[[https://github.com/hdouglassjr/WindowsCredentialApp/tree/master/WindowsCredWpfApp/images/WinCredUI.png|alt=UI]]
 
 [id]:https://github.com/ilyalozovyy/credentialmanagement
 [id2]:https://github.com/MahApps
