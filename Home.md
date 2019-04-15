@@ -27,4 +27,5 @@ What inspired this idea was to alleviate constant manual updating of passwords t
 ## Filter Demo
 [[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/FilterTargetsDemo.png]]
 
-[^footnote] **Note:** Future release changes will include a form for creating a new generic credential, a grouping view, and an installer project.
+## Select and Enter New Password
+[[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdatePwdDemo.png]]
