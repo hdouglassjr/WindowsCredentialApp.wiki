@@ -31,4 +31,4 @@ What inspired this idea was to alleviate constant manual updating of passwords t
 [[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdatePwdDemo.png]]
 
 ## Update Success Message Listing Affected Target(s)
-[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdateSuccessMsg.png]]
+[[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdateSuccessMsg.png]]
