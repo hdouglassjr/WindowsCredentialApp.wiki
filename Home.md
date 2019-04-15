@@ -3,7 +3,6 @@
 ## Project Details
 This repository is a working WPF UI application to list windows generic credentials stored in the Credential Manager  using the builtin command cmdkey:
 ```
->cmdkey /list
 >cmdkey /list:DemoTarget*
 Currently stored credentials for DemoTarget*:
 
