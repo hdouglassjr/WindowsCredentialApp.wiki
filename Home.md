@@ -12,7 +12,7 @@ In addition to just listing your generic credentials, it also gives you the abil
 * Delete selected credentials
 * Dialog messages for input issues
 
-What inspired this idea was to eleviate constant manual updating of passwords through the Credential Manager applet or issuing commands via the command line using cmdkey.exe.  It makes use of the helpful Credential Management API posted by [ilyalozovyy][id] and UI styling and themes using [MahApps][id2] and [MaterialDesignXAML][id3].
+What inspired this idea was to alleviate constant manual updating of passwords through the Credential Manager applet or issuing commands via the command line using cmdkey.exe.  It makes use of the helpful Credential Management API posted by [ilyalozovyy][id] and UI styling and themes using [MahApps][id2] and [MaterialDesignXAML][id3].
 
 ## The User Interface
 [[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/WinCredUI.png]]
@@ -21,4 +21,4 @@ What inspired this idea was to eleviate constant manual updating of passwords th
 [id2]:https://github.com/MahApps
 [id3]:https://github.com/MaterialDesignInXAML
 
-[^footnote] **Note:** Future release changes will include a form for creating a new generic credential, a grouping view and an installer project.
+[^footnote] **Note:** Future release changes will include a form for creating a new generic credential, a grouping view, and an installer project.
