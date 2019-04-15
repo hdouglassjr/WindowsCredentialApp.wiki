@@ -29,3 +29,6 @@ What inspired this idea was to alleviate constant manual updating of passwords t
 
 ## Select and Enter New Password
 [[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdatePwdDemo.png]]
+
+## Update Success Message Listing Affected Target(s)
+[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/UpdateSuccessMsg.png]]
