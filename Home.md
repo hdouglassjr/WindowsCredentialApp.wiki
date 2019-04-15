@@ -22,6 +22,6 @@ What inspired this idea was to alleviate constant manual updating of passwords t
 [id3]:https://github.com/MaterialDesignInXAML
 
 ## What it Enhances
-[[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/WindowsCred10Mgr.png]]
+[[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/Windows10CredMgr.png]]
 
 [^footnote] **Note:** Future release changes will include a form for creating a new generic credential, a grouping view, and an installer project.
