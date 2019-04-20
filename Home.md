@@ -25,7 +25,7 @@ In addition to just listing your generic credentials, it also gives you the abil
 * Delete selected credentials
 * Dialog messages for input issues
 
-What inspired this idea was to alleviate constant manual updating of passwords through the Credential Manager applet or issuing commands via the command line using cmdkey.exe.  It makes use of the helpful Credential Management API posted by [ilyalozovyy][id] and UI styling and themes using [MahApps][id2] and [MaterialDesignXAML][id3].
+What inspired this idea was to alleviate constant manual updating of passwords through the Credential Manager applet or issuing commands via the command line using cmdkey.exe.  This UI can dynamically select, filter and update or delete generic windows credential from one to a bulk selection.  It makes use of the helpful Credential Management API posted by [ilyalozovyy][id] and UI styling and themes using [MahApps][id2] and [MaterialDesignXAML][id3].
 
 ## What it Enhances
 [[https://github.com/hdouglassjr/WindowsCredentialApp/blob/master/WindowsCredWpfApp/images/Windows10CredMgr.png]]
